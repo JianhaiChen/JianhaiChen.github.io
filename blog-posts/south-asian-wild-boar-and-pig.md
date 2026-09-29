@@ -2,7 +2,7 @@
 title: South Asian wild boar and pig genomics
 slug: south-asian-wild-boar-and-pig
 date: 2026-05-10
-category: Project story / Accepted by Science
+category: Project story / Published in Science
 summary: A ten-year project on wild boar origin, domestic pigs, and population genomics.
 ---
 
@@ -22,7 +22,7 @@ The project was fortunate to receive strong support from my mentor Dr. Shuhong Z
 
 The project also owes a great deal to Dr. Greger Larson, Dr. Laurent Frantz, and Dr. Lingzhao Fang, whose contributions were enormous. We had several in-depth discussions together at the Plant and Animal Genome (PAG) Conference, followed by many online meetings over the years. Laurent even traveled to China specifically for this project and spent several months there discussing the work with our team. Their expertise, critical questions, and generosity shaped how we analyzed the data and how we understood the history of wild boars and pigs. Their earlier work on the evolution of wild boars, pigs, and the wider pig family (Suidae) also laid a solid foundation on which our project was built (Frantz et al., 2016).
 
-Our manuscript has now been written and submitted. The review process has already taken about two years, and the paper is accepted in Science. The title is: **Ancient introgression drives wild boar expansion and phenotypic diversification of domestic pigs**. Please see [https://www.science.org/doi/10.1126/science.adq7553](https://www.science.org/doi/10.1126/science.adq7553).
+Our manuscript has now been written and submitted. The review process has already taken about two years, and the paper was published in Science on September 24, 2026 (Science 393: 1335–1341). The title is: **Ancient introgression drives wild boar expansion and phenotypic diversification of domestic pigs**. Please see [https://www.science.org/doi/10.1126/science.adq7553](https://www.science.org/doi/10.1126/science.adq7553).
 
 Welcome to the South-Asian-Wild-boar-and-pig research project. The primary dataset is available on [Zenodo](https://zenodo.org/records/10529160), and the project documentation and population genomics pipeline are collected in the [GitHub Wiki](https://github.com/JianhaiChen/South-Asian-Wild-boar-and-pig/wiki).
 
