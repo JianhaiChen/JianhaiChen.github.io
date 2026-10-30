@@ -2,7 +2,7 @@
 title: Rare diseases and new genes in human evolution
 slug: new-genes-and-human-disease
 date: 2025-02-14
-category: Project story / Published in Genome Research
+category: Project story
 summary: What Mendelian disease phenotypes reveal about how young genes shape human evolution.
 ---
 
@@ -32,13 +32,13 @@ We then integrated de novo germline variants from more than 46,000 parent-offspr
 
 The proportion of genes associated with Mendelian disease increases progressively with gene age. Older genes tend to be longer and carry a greater burden of deleterious de novo variants.
 
-At the same time, evolutionarily new genes associated with biomedical phenotypes appear to have been incorporated into the human genome at a remarkably steady rate—approximately 0.07% per million years.
+At the same time, evolutionarily new genes associated with biomedical phenotypes appear to have been incorporated into the human genome at a fairly steady rate—approximately 0.07% per million years.
 
 Young genes are particularly enriched for diseases affecting the male reproductive system. The X chromosome also carries an excess of genes associated with male reproductive phenotypes, a pattern consistent with the evolutionary forces underlying the faster-X and faster-male effects and with a potential role for sexual selection.
 
 Young genes are also associated with phenotypes related to evolutionary innovations in humans, including brain size, intellectual development, musculoskeletal traits, and color vision.
 
-Perhaps most interestingly, we found that pleiotropy increases with gene age following a logistic trajectory. This observation led us to propose a “pleiotropy-barrier” model: young genes initially have relatively few functions and therefore face fewer functional constraints, leaving greater evolutionary space for phenotypic innovation. As genes become older and accumulate additional functions, increasing pleiotropy may progressively constrain their evolutionary trajectories.
+We also found that pleiotropy increases with gene age following a logistic trajectory. This observation led us to propose a “pleiotropy-barrier” model: young genes initially have relatively few functions and therefore face fewer functional constraints, leaving greater evolutionary space for phenotypic innovation. As genes become older and accumulate additional functions, increasing pleiotropy may progressively constrain their evolutionary trajectories.
 
 ### Why are rare diseases rare?
 
@@ -50,7 +50,7 @@ In this sense, rare diseases offer more than a window into human pathology. They
 
 ### People behind the work
 
-This work was a close collaboration with Dr. Manyuan Long. I am grateful to Patrick for laying the foundation for the project, to Manyuan for entrusting me with it and for the many discussions we had about new genes and evolutionary innovation, and to Bairong Shen for his long-term support during my time at West China Hospital.
+This work was a close collaboration with Dr. Manyuan Long. I am grateful to Patrick for laying the foundation for the project, and to Manyuan for entrusting me with it and for the many discussions we had about new genes and evolutionary innovation.
 
 After a long journey, the work was published in _Genome Research_:
 

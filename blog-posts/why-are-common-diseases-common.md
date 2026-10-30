@@ -2,7 +2,7 @@
 title: Why are common diseases common?
 slug: why-are-common-diseases-common
 date: 2026-08-29
-category: Project story / Manuscript under review
+category: Project story
 summary: Why some human diseases are common and others rare, and how disease-associated genetic variation is coupled to reproductive fitness.
 ---
 
@@ -11,9 +11,9 @@ summary: Why some human diseases are common and others rare, and how disease-ass
 > — Theodosius Dobzhansky, 1973
 
 Human diseases vary enormously in prevalence. Some affect a substantial
-fraction of the population, whereas others are exceedingly rare. Epidemiology
-has documented this variation in extraordinary detail, yet a basic evolutionary
-question remains:
+fraction of the population, whereas others are very rare. Epidemiology has
+documented this variation in great detail, yet a basic evolutionary question
+remains:
 
 **Why are some diseases common while others are rare?**
 
@@ -25,12 +25,10 @@ enormous value on experimental precision: perturb a gene, control the genetic
 background, observe the phenotype, and use reverse genetics to establish
 mechanism.
 
-That approach is extraordinarily powerful. But I became increasingly
-surprised about a view I sometimes heard that human genetic studies
-are inherently less rigorous or less informative because humans cannot be
-experimentally manipulated with the precision possible in model organisms.
-
-My experience in human rare-disease genomics led me to a different but optimistic view.
+That approach is very powerful. I sometimes heard the view that human genetic
+studies are less informative because humans cannot be experimentally
+manipulated with the same precision. Working on human rare-disease genomics
+gave me a somewhat different view.
 
 Human genetics comes with a different kind of scientific resource: an enormous
 natural record accumulated through centuries of medicine and, more recently,
@@ -42,7 +40,7 @@ Consider Duchenne muscular dystrophy. Generations of physicians, geneticists,
 pathologists, molecular biologists, and families have collectively
 characterized its incidence, inheritance, natural history, reproductive
 consequences, molecular pathology, and clinical progression. It would be
-extraordinarily difficult to reproduce that depth of accumulated knowledge for
+very difficult to reproduce that depth of accumulated knowledge for
 a single analogous phenotype in a model organism, let alone for thousands of
 phenotypes.
 
@@ -58,9 +56,9 @@ poorly represent the standing variation responsible for quantitative fitness
 differences. The perturbation is real, but it need not represent the
 distribution of genetic effects on which evolution ordinarily acts in natural
 populations. In that sense, a knockout can resemble the large-effect
-loss-of-function mutations I worked on myself in rare human genetic disease,
-such as the *DMD* splice-donor variant described below:
-extraordinarily informative about biological mechanism, but not necessarily
+loss-of-function mutations seen in rare human genetic disease, such as the
+*DMD* splice-donor variant mentioned below: highly informative about biological
+mechanism, but not necessarily
 representative of the genetic variation through which fitness normally varies
 within a population.
 
@@ -87,39 +85,22 @@ genetics. Three kinds of study ask three different questions:
 - **Quantitative population genetics.** How does naturally segregating genetic
   variation relate to fitness across the population?
 
-The third is the one that corresponds to what this project set out to measure.
-For the questions I became interested in, that distinction gave me both
-confidence and excitement. I was no longer asking only what an experimentally
-constructed perturbation could do; I could ask what naturally occurring genetic
-variation actually does across a population. I was looking directly at the
-distribution of genetic variation, disease, and reproductive success that
-exists in a population, with each individual representing one observation from
-that evolutionary process.
+The third is the one that corresponds to what this project set out to measure:
+not what an engineered perturbation can do, but what naturally occurring
+genetic variation does across a population, with each individual representing
+one observation from that evolutionary process.
 
 And behind every data point was a person who once breathed, felt, lived,
-reproduced, suffered, and experienced the world much as we do. I found that
-realization profoundly moving. These datasets are not merely collections of
+reproduced, suffered, and experienced the world much as we do. I find that
+moving. These datasets are not merely collections of
 measurements; they are the accumulated biological histories of real human
 lives. I am deeply grateful to the participants whose contributions made this
 collective record of human variation possible.
 
-My earlier work examined how evolutionarily new genes contribute to human
-disease:
-
-> Chen J-H, Landback P, Arsala D, Guzzetta A, Xia S, ... Zhang YE, Cheng J,
-> Shen B, Long M. Evolutionarily new genes in humans with disease phenotypes
-> reveal functional enrichment patterns shaped by adaptive innovation and
-> sexual selection. *Genome Research* 35:379–392 (2025).
-> doi:10.1101/gr.279498.124
-
-In parallel, I worked directly on rare Mendelian disease, including the
-identification of a splice-donor mutation in *DMD* causing Duchenne muscular
-dystrophy:
-
-> Chen J, Jia Y, Zhong J, Zhang K, Dai H, He G, Li F, Zeng L, Fan C, Xu H.
-> Novel mutation leading to splice donor loss in a conserved site of DMD gene
-> causes Duchenne muscular dystrophy with cryptorchidism.
-> *Journal of Medical Genetics* 61:741–749 (2024). doi:10.1136/jmg-2024-109896
+Before this project, I had worked with colleagues on how evolutionarily new
+genes relate to human disease ([Genome Research, 2025](https://doi.org/10.1101/gr.279498.124))
+and on a splice-donor mutation in *DMD* causing Duchenne muscular
+dystrophy ([Journal of Medical Genetics, 2024](https://doi.org/10.1136/jmg-2024-109896)).
 
 Rare-disease studies routinely begin with a number: the prevalence of the
 disease. Duchenne affects roughly one in several thousand male births; other
@@ -237,8 +218,6 @@ population-level evolutionary hypothesis:
 
 **The reproductive consequences of disease-associated genetic variation may
 help explain variation in human disease prevalence.**
-
-Long live evolutionary biology.
 
 The manuscript is under review; a preprint is in production at
 Research Square.
